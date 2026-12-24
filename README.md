@@ -64,11 +64,31 @@ Apply the SQL migrations in `supabase/migrations/` to your Supabase PostgreSQL d
 - `20261105_production_cohort_and_29_classes_alignment.sql`
 - `20261118_risk_predictions_persistence.sql`
 
-### 4. Run Locally
+### 4. Create a Local Demo User
+After configuring `.env.local` (with `NODE_ENV="development"`) and applying the migrations, create a local staff demo account with a password you choose locally:
+```bash
+npm run setup:demo-user
+```
+The interactive prompt asks for an email address, display name, staff role (default: `INSTITUTION_ADMIN`), institution ID (default: `inst-local-demo`), and a hidden password of at least 8 characters.
+
+For automated local setup without interactive prompts, pass environment variables in your shell session:
+```bash
+DEMO_USER_EMAIL="demo.admin@example.edu" DEMO_USER_PASSWORD="[CHOSEN_LOCAL_PASSWORD]" npm run setup:demo-user
+```
+
+**Safety guardrails built into `setup:demo-user`:**
+- Refuses to run when `NODE_ENV=production`, in Vercel/Railway/CI environments, or when `.env.production.local` is present.
+- Does not ship or default to any shared/hardcoded password.
+- Refuses to overwrite an existing user account if the email already exists.
+- Hashes the chosen password with `bcryptjs` (12 salt rounds) so normal login and role-based access protections remain unchanged.
+
+### 5. Run and Sign In Locally
 ```bash
 npm run dev
 ```
-Open [http://localhost:3000](http://localhost:3000).
+1. Open [http://localhost:3000/login](http://localhost:3000/login).
+2. Sign in with the email and password you configured in step 4.
+3. Once signed in as `INSTITUTION_ADMIN`, you can manage users in `/admin`, import or add students in `/students`, and explore `/analytics`, `/reports`, `/interventions`, and `/ai-advisor`.
 
 To verify type checking, linting, and production standalone builds:
 ```bash

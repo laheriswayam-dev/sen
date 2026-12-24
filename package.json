@@ -9,6 +9,7 @@
     "start:standalone": "node scripts/start-standalone.mjs",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
+    "setup:demo-user": "node scripts/setup-demo-user.mjs",
     "ml:generate": "python ml/generate_dataset.py",
     "ml:train": "python ml/train.py",
     "ml:evaluate": "python ml/evaluate.py"
