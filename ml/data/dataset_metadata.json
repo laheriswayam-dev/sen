@@ -1,0 +1,33 @@
+{
+  "datasetName": "EDU-INSIGHT Synthetic Longitudinal Academic Cohorts",
+  "provenance": "SYNTHETIC_ONLY_UNVERIFIED",
+  "generatedAt": "2026-10-29T09:14:23.367718Z",
+  "randomSeed": 42,
+  "totalStudents": 1000,
+  "totalRecords": 4000,
+  "maxTerms": 4,
+  "labelDistribution": {
+    "positiveAtRisk": 355,
+    "negativeOnTrack": 3645,
+    "positivePercent": 8.88,
+    "negativePercent": 91.12
+  },
+  "gradingScale": "Indian University CBCS 10.0 Scale",
+  "targetDefinition": "Academic failure in semester t+1 (Semester SGPA < 5.00 or active course backlogs >= 2)",
+  "leakagePrevention": {
+    "featureCutoff": "All features strictly observed at or before end of semester t",
+    "outcomeCutoff": "Outcome strictly evaluated during subsequent semester t+1",
+    "excludedAttributes": [
+      "student_id_hash",
+      "provenance_label",
+      "term_index",
+      "target_future_failure"
+    ]
+  },
+  "missingnessRates": {
+    "is_cgpa_missing": 26.7,
+    "is_attendance_missing": 2.23,
+    "is_lms_missing": 4.65,
+    "is_midterm_missing": 3.62
+  }
+}

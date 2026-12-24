@@ -1,0 +1,77 @@
+# Production Deployment Exclusion Manifest (.vercelignore)
+# Generated for Task A11.8.1
+
+# Environment and Secret Files
+.env
+.env.*
+.env.local
+.env.production.local
+.env.preview.local
+.env.development.local
+*.env
+atlas-credentials.env
+
+# Backups, Dumps & Recovery Archives
+backups
+*SourceDump*
+*source_dump*
+*.bak
+*.backup
+*.tar.gz
+*.zip
+
+# Data Staging, Scratch & Workspaces
+staging
+scratch
+
+# Migration Scripts & Database Tools
+scripts
+supabase
+*.sql
+
+# Test Suites & Mocks
+tests
+test-screenshots
+__tests__
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Certificates, Keys & Credentials
+certs
+credentials
+supabase-prod-ca.crt
+*.crt
+*.pem
+*.key
+LOGIN_CREDENTIALS.md
+LOGIN.md
+SECRETS.md
+*.local.md
+
+# Demonstration Assets, Local Screenshots & Large Media
+PHASE_B
+screenshots
+test-screenshots*
+
+# Student Manifests & Spreadsheets
+*.xlsx
+*.xls
+*.csv
+
+# Documentation, Local Reports & Logs
+docs
+*.log
+*.log.*
+step-*.md
+design-system
+
+# Agent Skills and Workflows
+.agent
+.agents
+.gsd
+
+# Editor and OS Artifacts
+.DS_Store
+Thumbs.db

@@ -1,0 +1,60 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Next.js & Build Output
+/.next/
+/out/
+/build
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Python Caches
+**/__pycache__/
+*.py[cod]
+
+# Vercel
+.vercel
+
+# Local Environment Files
+.env
+.env.*
+.env*
+*.env
+!.env.example
+
+# Keys, Certificates & Credentials
+*.pem
+*.crt
+*.key
+credentials/
+LOGIN.md
+LOGIN_CREDENTIALS.md
+SECRETS.md
+
+# Backups, Staging Data & Exports
+backups/
+staging/
+scratch/
+*.csv
+chrome-qa-inventory.json
+
+# Screenshots & Local Reports
+screenshots/
+test-screenshots/
+test-screenshots-local/
+test-screenshots-sprint/
+e2e/screenshots/
+docs/evidence/
+PHASE_B/
+*.local.md
+
+# OS Artifacts
+.DS_Store
+Thumbs.db

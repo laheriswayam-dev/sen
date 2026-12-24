@@ -1,0 +1,159 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://edu-insight.mitadt.edu.in/schemas/prediction-schema-v2.1.1.json",
+  "title": "AIAcademicRiskAssessmentResponse",
+  "description": "EDU-INSIGHT 2.0 — Research AI Academic Risk Assessment Schema (Version 2.1.1). Formalizes bounded, de-identified risk assessment outputs. Enforces risk index separation from probabilities.",
+  "type": "object",
+  "required": [
+    "assessmentId",
+    "studentToken",
+    "predictionTarget",
+    "predictionHorizon",
+    "riskIndex",
+    "riskClassification",
+    "calibratedFailureProbability",
+    "contributingFactors",
+    "evidenceCitations",
+    "dataCompleteness",
+    "recommendedInterventions",
+    "uncertaintyRationale",
+    "modelVersion",
+    "promptVersion",
+    "assessedAt"
+  ],
+  "properties": {
+    "assessmentId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "Unique cryptographic assessment identifier (UUID v4)."
+    },
+    "studentToken": {
+      "type": "string",
+      "pattern": "^STU-[A-F0-9]{8}$",
+      "description": "Server-side HMAC-derived ephemeral pseudonymous token. Strictly zero PII."
+    },
+    "predictionTarget": {
+      "type": "string",
+      "enum": ["NEW_BACKLOG_RISK_INDEX_NEXT_TERM"],
+      "description": "Standardized prediction target: NEW_BACKLOG_RISK_INDEX_NEXT_TERM. Replaces all legacy probability naming."
+    },
+    "predictionHorizon": {
+      "type": "string",
+      "example": "AY2024_25_EVEN",
+      "description": "Target future examination period for which academic risk is estimated."
+    },
+    "riskIndex": {
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Provisional heuristic risk intensity index (0-29 Low, 30-59 Moderate, 60-100 Critical). Must be NULL when data is incomplete or assessment is pending. Strictly NOT a probability."
+    },
+    "riskClassification": {
+      "type": "string",
+      "enum": ["LOW", "MODERATE", "CRITICAL", "ASSESSMENT_PENDING"],
+      "description": "Authoritative qualitative risk tier. ASSESSMENT_PENDING when data completeness is insufficient."
+    },
+    "calibratedFailureProbability": {
+      "type": ["number", "null"],
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "Calibrated statistical probability of failure. MUST remain NULL until genuine multi-semester longitudinal data permits empirical calibration."
+    },
+    "contributingFactors": {
+      "type": "array",
+      "description": "Structured list of contributing academic factors identified through grounded reasoning.",
+      "items": {
+        "type": "object",
+        "required": ["factorName", "category", "severity", "evidenceClaim"],
+        "properties": {
+          "factorName": { "type": "string" },
+          "category": {
+            "type": "string",
+            "enum": [
+              "ACADEMIC_PERFORMANCE",
+              "PREREQUISITE_DEFICIT",
+              "CREDIT_OVERLOAD",
+              "HISTORICAL_BACKLOG"
+            ]
+          },
+          "severity": {
+            "type": "string",
+            "enum": ["HIGH", "MEDIUM", "LOW"]
+          },
+          "evidenceClaim": {
+            "type": "string",
+            "description": "Verifiable claim derived strictly from supplied student evidence payload."
+          }
+        }
+      }
+    },
+    "evidenceCitations": {
+      "type": "array",
+      "description": "Deterministic citations linking every contributing factor to verified server-side ground truth.",
+      "items": {
+        "type": "object",
+        "required": ["sourceFactKey", "serverGroundTruthValue", "citationType"],
+        "properties": {
+          "sourceFactKey": {
+            "type": "string",
+            "description": "Identifier of the verified fact (e.g. 'students.current_sgpa', 'students.active_backlogs_count')."
+          },
+          "serverGroundTruthValue": {
+            "type": "string",
+            "description": "Exact value recorded in the institutional database ground truth."
+          },
+          "citationType": {
+            "type": "string",
+            "enum": ["DATABASE_RECORD", "ACADEMIC_ORDINANCE", "SYLLABUS_PREREQUISITE"]
+          }
+        }
+      }
+    },
+    "dataCompleteness": {
+      "type": "object",
+      "required": ["score", "missingIndicators", "isAssessmentValid"],
+      "properties": {
+        "score": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "missingIndicators": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "isAssessmentValid": { "type": "boolean" }
+      }
+    },
+    "recommendedInterventions": {
+      "type": "array",
+      "description": "Standardized academic interventions mapped to authorized university roles.",
+      "items": {
+        "type": "object",
+        "required": ["interventionType", "description", "targetRole"],
+        "properties": {
+          "interventionType": { "type": "string" },
+          "description": { "type": "string" },
+          "targetRole": {
+            "type": "string",
+            "enum": ["MENTOR", "HOD", "FACULTY", "STUDENT"]
+          }
+        }
+      }
+    },
+    "uncertaintyRationale": {
+      "type": "string",
+      "description": "Explicit statement of epistemic uncertainty, missing indicators, or data gaps."
+    },
+    "modelVersion": {
+      "type": "string",
+      "description": "Unique identifier of the AI model and checkpoint."
+    },
+    "promptVersion": {
+      "type": "string",
+      "description": "Semantic version of the structured system prompt template."
+    },
+    "assessedAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 UTC timestamp of assessment generation."
+    }
+  }
+}
+

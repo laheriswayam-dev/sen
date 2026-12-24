@@ -1,0 +1,479 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Urbanist:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-urbanist: 'Urbanist', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-space-mono: 'Space Mono', ui-monospace, monospace;
+    --font: var(--font-urbanist), "Urbanist", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-mono: var(--font-space-mono), "Space Mono", ui-monospace, monospace;
+
+    /* Olvara Exact Font Scale */
+    --fs-2xs: 11px;
+    --fs-xs: 12px;
+    --fs-sm: 12.5px;
+    --fs-md: 13.5px;
+    --fs-base: 14px;
+    --fs-lg: 15px;
+    --fs-xl: 17px;
+    --fs-2xl: 20px;
+    --fs-3xl: 22px;
+    --fs-4xl: 26px;
+    --fs-display: 34px;
+
+    /* Olvara Surface & Canvas Colors */
+    --bg: #edf0ec;
+    --surface: #fbfcfa;
+    --surface-2: #f3f5f1;
+    --raised: #fdfefc;
+    --well: rgba(20, 32, 27, 0.055);
+    --line: rgba(20, 32, 27, 0.078);
+    --line-2: rgba(20, 32, 27, 0.15);
+    --shadow: 0 1px 2px rgba(20, 32, 27, 0.04), 0 18px 40px -28px rgba(20, 40, 32, 0.28);
+    --shadow-pop: 0 26px 60px -20px rgba(16, 28, 22, 0.32), 0 2px 8px rgba(16, 28, 22, 0.08);
+
+    /* Text Colors */
+    --text: #16201b;
+    --muted: #59645e;
+    --faint: #6c7771;
+
+    /* Olvara Forest Accent & Sidebar */
+    --primary: #255446;
+    --on-primary: #f2f6f3;
+    --side: #15241f;
+    --on-side: #e9eee9;
+    --side-dim: rgba(233, 238, 233, 0.64);
+    --side-hover: rgba(255, 255, 255, 0.07);
+    --side-pill: #ebdfc6;
+    --on-side-pill: #15241f;
+    --ink-card: #15241f;
+    --on-ink: #eef2ee;
+    --ink-dim: rgba(238, 242, 238, 0.66);
+
+    /* Olvara Semantic Indicators */
+    --good: #2a7349;
+    --warn: #8f5a00;
+    --bad: #b23a2a;
+    --info: #2c5f9e;
+    --amber: #9c5c16;
+    --amber-fill: #d39447;
+
+    /* Radii */
+    --r-card: 22px;
+    --r-tile: 16px;
+    --r-ctl: 12px;
+    --radius: 22px;
+
+    /* Tailwind HSL mappings */
+    --background: 100 8% 93%; /* #EDF0EC */
+    --foreground: 150 19% 10%; /* #16201B */
+    --card: 90 20% 99%; /* #FBFCFA */
+    --card-foreground: 150 19% 10%;
+    --popover: 90 20% 99%;
+    --popover-foreground: 150 19% 10%;
+    --secondary: 100 8% 95%;
+    --secondary-foreground: 150 19% 10%;
+    --border: 150 15% 10% / 0.08;
+    --input: 150 15% 10% / 0.12;
+    --ring: 161 39% 24%;
+  }
+
+  .dark {
+    /* Olvara Dark Theme Palette */
+    --bg: #0E1714;
+    --surface: #172621;
+    --surface-2: #121E1A;
+    --raised: #1E312B;
+    --well: rgba(255, 255, 255, 0.05);
+    --line: rgba(255, 255, 255, 0.09);
+    --line-2: rgba(255, 255, 255, 0.16);
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.35), 0 20px 45px -20px rgba(0, 0, 0, 0.6);
+    --shadow-pop: 0 26px 60px -20px rgba(0, 0, 0, 0.7), 0 2px 10px rgba(0, 0, 0, 0.3);
+
+    /* Text Colors */
+    --text: #E9EFEA;
+    --muted: #95A59C;
+    --faint: #A8B5AE;
+
+    /* Accent & Sidebar */
+    --primary: #2E6857;
+    --on-primary: #FBFCFA;
+    --side: #0A120F;
+    --on-side: #E9EEE9;
+    --side-dim: rgba(233, 238, 233, 0.6);
+    --side-hover: rgba(255, 255, 255, 0.08);
+    --side-pill: #EBDFC6;
+    --on-side-pill: #15241F;
+    --ink-card: #121E1A;
+    --on-ink: #E9EFEA;
+    --ink-dim: rgba(233, 239, 234, 0.65);
+
+    /* Tailwind HSL mappings for dark mode */
+    --background: 160 25% 7%; /* #0E1714 */
+    --foreground: 135 15% 93%; /* #E9EFEA */
+    --card: 161 18% 12%; /* #172621 */
+    --card-foreground: 135 15% 93%;
+    --popover: 161 18% 12%;
+    --popover-foreground: 135 15% 93%;
+    --secondary: 160 22% 10%;
+    --secondary-foreground: 135 15% 93%;
+    --border: 0 0% 100% / 0.09;
+    --input: 0 0% 100% / 0.12;
+    --ring: 161 39% 36%;
+  }
+}
+
+@layer base {
+  * {
+    border-color: rgba(20, 32, 27, 0.08);
+  }
+  .dark * {
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+  html {
+    background-color: var(--bg);
+    color: var(--text);
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--text);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-weight: 400;
+    letter-spacing: 0.02em;
+  }
+
+  :focus-visible {
+    outline: none;
+    border-color: #255446;
+    box-shadow: 0 0 0 3px rgba(37, 84, 70, 0.2);
+  }
+
+  a.inline-link {
+    color: #255446;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  a.inline-link:hover {
+    opacity: 0.85;
+  }
+}
+
+/* ─── Olvara Design System Utilities ────────────────────────────── */
+@layer utilities {
+  /* Porcelain Primary Surface */
+  .card-olvara {
+    background-color: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+    position: relative;
+    color: var(--text);
+  }
+
+  .dark .card-olvara {
+    background-color: #172621;
+    border-color: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4), 0 20px 45px -20px rgba(0, 0, 0, 0.6);
+    color: #E9EFEA;
+  }
+
+  /* Deep Obsidian / Forest Ink Hero Card */
+  .card-ink {
+    background-color: #15241F;
+    color: #FBFCFA;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 22px;
+    box-shadow: 0 24px 50px -30px rgba(10, 24, 18, 0.55);
+    position: relative;
+  }
+
+  .dark .card-ink {
+    background-color: #121E1A;
+    border-color: rgba(255, 255, 255, 0.12);
+  }
+
+  /* Secondary subtle tile */
+  .tile-muted {
+    background-color: rgba(20, 32, 27, 0.055);
+    border-radius: 16px;
+    border: 1px solid rgba(20, 32, 27, 0.04);
+  }
+
+  .dark .tile-muted {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.06);
+  }
+
+  /* Floating Search Pill */
+  .pill-search {
+    background-color: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 23px;
+    box-shadow: var(--shadow);
+    color: var(--text);
+  }
+
+  .dark .pill-search {
+    background-color: #172621;
+    border-color: rgba(255, 255, 255, 0.1);
+    color: #E9EFEA;
+  }
+
+  /* Pill Buttons */
+  .btn-pill-primary {
+    background-color: #15241F;
+    color: #FBFCFA;
+    border-radius: 21px;
+    padding: 8px 18px;
+    font-weight: 600;
+    font-size: 13.5px;
+    transition: all 180ms ease;
+  }
+  .dark .btn-pill-primary {
+    background-color: #255446;
+    color: #FBFCFA;
+  }
+  .btn-pill-primary:hover:not(:disabled) {
+    background-color: #255446;
+    transform: translateY(-0.5px);
+  }
+  .dark .btn-pill-primary:hover:not(:disabled) {
+    background-color: #2E6857;
+  }
+  .btn-pill-primary:active:not(:disabled) {
+    transform: translateY(0);
+  }
+
+  .btn-pill-secondary {
+    background-color: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--line-2);
+    border-radius: 21px;
+    padding: 8px 18px;
+    font-weight: 600;
+    font-size: 13.5px;
+    transition: all 180ms ease;
+  }
+  .dark .btn-pill-secondary {
+    background-color: #172621;
+    color: #E9EFEA;
+    border-color: rgba(255, 255, 255, 0.12);
+  }
+  .btn-pill-secondary:hover:not(:disabled) {
+    background-color: var(--surface-2);
+  }
+  .dark .btn-pill-secondary:hover:not(:disabled) {
+    background-color: #1E312B;
+  }
+
+  /* Floating Pill Badges */
+  .badge-pill {
+    border-radius: 16px;
+    padding: 3px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  /* Canvas background */
+  .page-canvas {
+    background-color: var(--bg);
+  }
+
+  /* Hover Lift */
+  [data-lift] {
+    transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  [data-lift]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px -8px rgba(20, 40, 32, 0.2);
+  }
+}
+
+/* ─── Olvara Custom SVG Charts ───────────────────────────────────── */
+.chart {
+  position: relative;
+  width: 100%;
+  user-select: none;
+}
+.chart__grid {
+  stroke: rgba(20, 32, 27, 0.06);
+  stroke-dasharray: 3 3;
+}
+.dark .chart__grid {
+  stroke: rgba(255, 255, 255, 0.07);
+}
+.chart__tick {
+  font-family: var(--font);
+  font-size: 11px;
+  fill: #59645E;
+}
+.chart__tick.active {
+  fill: #16201B;
+  font-weight: 600;
+}
+.dark .chart__tick {
+  fill: #95A59C;
+}
+.dark .chart__tick.active {
+  fill: #E9EFEA;
+  font-weight: 600;
+}
+.chart__hover line {
+  stroke: rgba(20, 32, 27, 0.2);
+  stroke-dasharray: 2 2;
+  stroke-width: 1.5;
+}
+.dark .chart__hover line {
+  stroke: rgba(255, 255, 255, 0.25);
+}
+.chart__tip {
+  position: absolute;
+  top: 10px;
+  transform: translateX(-50%);
+  background: #FBFCFA;
+  border: 1px solid rgba(20, 32, 27, 0.12);
+  box-shadow: 0 10px 25px -5px rgba(20, 32, 27, 0.15);
+  border-radius: 14px;
+  padding: 6px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  pointer-events: none;
+  z-index: 10;
+  white-space: nowrap;
+}
+.dark .chart__tip {
+  background: #172621;
+  border-color: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+}
+.chart__tip small {
+  font-size: 11px;
+  color: #59645E;
+  font-weight: 500;
+}
+.dark .chart__tip small {
+  color: #95A59C;
+}
+.chart__tip span {
+  font-size: 12.5px;
+  color: #16201B;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.dark .chart__tip span {
+  color: #E9EFEA;
+}
+.chart__tip span i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Stacked bar */
+.stackbar {
+  display: flex;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  background: rgba(20, 32, 27, 0.06);
+  gap: 2px;
+}
+.stackbar i {
+  height: 100%;
+  display: block;
+  transition: flex-grow 0.4s ease;
+}
+
+/* Ring */
+.ring {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.ring__label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ─── Scrollbars ────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(20, 32, 27, 0.15);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(20, 32, 27, 0.30);
+}
+
+/* ─── Print Stylesheet for Browser Print-to-PDF ────────────────── */
+@media print {
+  aside, header, nav, button, .no-print, [aria-label="Filter dashboard by academic term"] {
+    display: none !important;
+  }
+  body, main {
+    background: white !important;
+    color: black !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+  .card-olvara, .card-ink, .card {
+    box-shadow: none !important;
+    border: 1px solid #D0D4CD !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    backdrop-filter: none !important;
+    background: white !important;
+    color: black !important;
+  }
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+  }
+  tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  th, td {
+    border-color: #D0D4CD !important;
+  }
+}

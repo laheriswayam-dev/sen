@@ -1,0 +1,1274 @@
+[
+  {
+    "studentRef": "SYNTH-STU-001",
+    "description": "Rule A Boundary: Exactly 2 active backlogs with normal SGPA/CGPA",
+    "currentSgpa": 6.5,
+    "currentCgpa": 7,
+    "activeBacklogsCount": 2,
+    "department": "Computer Science & Engineering",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-002",
+    "description": "Rule A: 3 active backlogs with high SGPA/CGPA",
+    "currentSgpa": 7.8,
+    "currentCgpa": 8.1,
+    "activeBacklogsCount": 3,
+    "department": "Information Technology",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-003",
+    "description": "Rule A: 4 active backlogs with moderate SGPA/CGPA",
+    "currentSgpa": 5.5,
+    "currentCgpa": 6,
+    "activeBacklogsCount": 4,
+    "department": "Computer Science & Engineering",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-004",
+    "description": "Rule A: 5 active backlogs with high SGPA/CGPA",
+    "currentSgpa": 8,
+    "currentCgpa": 8.5,
+    "activeBacklogsCount": 5,
+    "department": "Information Technology",
+    "semester": 7,
+    "academicYear": "LY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-005",
+    "description": "Rule A: Boundary backlogs=2 at exact SGPA=5.0 and CGPA=5.5 thresholds",
+    "currentSgpa": 5,
+    "currentCgpa": 5.5,
+    "activeBacklogsCount": 2,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-006",
+    "description": "Rule B Boundary: SGPA 4.99 with 0 backlogs and high CGPA",
+    "currentSgpa": 4.99,
+    "currentCgpa": 6.5,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_B_SUB_PASSING_SGPA"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-007",
+    "description": "Rule B: SGPA 4.50 with 0 backlogs and good CGPA",
+    "currentSgpa": 4.5,
+    "currentCgpa": 7.2,
+    "activeBacklogsCount": 0,
+    "department": "Information Technology",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_B_SUB_PASSING_SGPA"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-008",
+    "description": "Rule B: SGPA 3.80 with 0 backlogs",
+    "currentSgpa": 3.8,
+    "currentCgpa": 6,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_B_SUB_PASSING_SGPA"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-009",
+    "description": "Rule B: SGPA 2.50 with 0 backlogs",
+    "currentSgpa": 2.5,
+    "currentCgpa": 5.8,
+    "activeBacklogsCount": 0,
+    "department": "Information Technology",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_B_SUB_PASSING_SGPA"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-010",
+    "description": "Rule B Floor: SGPA 0.00 with 0 backlogs",
+    "currentSgpa": 0,
+    "currentCgpa": 6,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_B_SUB_PASSING_SGPA"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-011",
+    "description": "Rule C Boundary: CGPA 5.49 with 1 backlog and passing SGPA",
+    "currentSgpa": 6,
+    "currentCgpa": 5.49,
+    "activeBacklogsCount": 1,
+    "department": "Computer Science & Engineering",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_C_BORDERLINE_CGPA_WITH_BACKLOG"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-012",
+    "description": "Rule C: CGPA 5.20 with 1 backlog and passing SGPA",
+    "currentSgpa": 5.5,
+    "currentCgpa": 5.2,
+    "activeBacklogsCount": 1,
+    "department": "Information Technology",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_C_BORDERLINE_CGPA_WITH_BACKLOG"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-013",
+    "description": "Rule C: CGPA 4.80 with 1 backlog and high SGPA 7.00",
+    "currentSgpa": 7,
+    "currentCgpa": 4.8,
+    "activeBacklogsCount": 1,
+    "department": "Computer Science & Engineering",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_C_BORDERLINE_CGPA_WITH_BACKLOG"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-014",
+    "description": "Rule C: CGPA 5.00 with 1 backlog and exact boundary SGPA 5.00",
+    "currentSgpa": 5,
+    "currentCgpa": 5,
+    "activeBacklogsCount": 1,
+    "department": "Information Technology",
+    "semester": 7,
+    "academicYear": "LY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_C_BORDERLINE_CGPA_WITH_BACKLOG"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-015",
+    "description": "Rule C: CGPA 3.90 with 1 backlog and passing SGPA 6.20",
+    "currentSgpa": 6.2,
+    "currentCgpa": 3.9,
+    "activeBacklogsCount": 1,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_C_BORDERLINE_CGPA_WITH_BACKLOG"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-016",
+    "description": "Multi-Rule: Rule A + Rule B (Backlogs=2, SGPA=4.80, CGPA=6.00)",
+    "currentSgpa": 4.8,
+    "currentCgpa": 6,
+    "activeBacklogsCount": 2,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN",
+      "RULE_B_SUB_PASSING_SGPA"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-017",
+    "description": "Multi-Rule: Rule A + Rule C (Backlogs=3, SGPA=6.00, CGPA=5.20)",
+    "currentSgpa": 6,
+    "currentCgpa": 5.2,
+    "activeBacklogsCount": 3,
+    "department": "Information Technology",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN",
+      "RULE_C_BORDERLINE_CGPA_WITH_BACKLOG"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-018",
+    "description": "Multi-Rule: Rule B + Rule C (Backlogs=1, SGPA=4.50, CGPA=5.10)",
+    "currentSgpa": 4.5,
+    "currentCgpa": 5.1,
+    "activeBacklogsCount": 1,
+    "department": "Computer Science & Engineering",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_B_SUB_PASSING_SGPA",
+      "RULE_C_BORDERLINE_CGPA_WITH_BACKLOG"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-019",
+    "description": "Multi-Rule: All Three Rules Triggered (Backlogs=3, SGPA=4.20, CGPA=4.90)",
+    "currentSgpa": 4.2,
+    "currentCgpa": 4.9,
+    "activeBacklogsCount": 3,
+    "department": "Computer Science & Engineering",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN",
+      "RULE_B_SUB_PASSING_SGPA",
+      "RULE_C_BORDERLINE_CGPA_WITH_BACKLOG"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-020",
+    "description": "Multi-Rule Severe: 6 backlogs, SGPA 2.00, CGPA 3.50",
+    "currentSgpa": 2,
+    "currentCgpa": 3.5,
+    "activeBacklogsCount": 6,
+    "department": "Information Technology",
+    "semester": 7,
+    "academicYear": "LY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN",
+      "RULE_B_SUB_PASSING_SGPA",
+      "RULE_C_BORDERLINE_CGPA_WITH_BACKLOG"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-021",
+    "description": "Normal Boundary: Exact SGPA 5.00 with 0 backlogs and CGPA 7.00",
+    "currentSgpa": 5,
+    "currentCgpa": 7,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-022",
+    "description": "Normal Boundary: Exact CGPA 5.50 with 1 backlog and SGPA 6.00",
+    "currentSgpa": 6,
+    "currentCgpa": 5.5,
+    "activeBacklogsCount": 1,
+    "department": "Information Technology",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-023",
+    "description": "Normal Boundary: Exact SGPA 5.00 and exact CGPA 5.50 with 0 backlogs",
+    "currentSgpa": 5,
+    "currentCgpa": 5.5,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-024",
+    "description": "Normal: 1 backlog with CGPA 6.50 and SGPA 6.50",
+    "currentSgpa": 6.5,
+    "currentCgpa": 6.5,
+    "activeBacklogsCount": 1,
+    "department": "Information Technology",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-025",
+    "description": "Normal Boundary: Just above thresholds (SGPA 5.01, CGPA 5.51, 1 backlog)",
+    "currentSgpa": 5.01,
+    "currentCgpa": 5.51,
+    "activeBacklogsCount": 1,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-026",
+    "description": "Normal: CGPA 5.49 with 0 backlogs (Rule C requires >= 1 backlog)",
+    "currentSgpa": 7.5,
+    "currentCgpa": 5.49,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-027",
+    "description": "Normal: SGPA 5.00, CGPA 5.49 with 0 backlogs",
+    "currentSgpa": 5,
+    "currentCgpa": 5.49,
+    "activeBacklogsCount": 0,
+    "department": "Information Technology",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-028",
+    "description": "Normal: SGPA 5.05, CGPA 5.55 with 0 backlogs",
+    "currentSgpa": 5.05,
+    "currentCgpa": 5.55,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-029",
+    "description": "Normal: SGPA 6.00, CGPA 7.50 with 1 backlog",
+    "currentSgpa": 6,
+    "currentCgpa": 7.5,
+    "activeBacklogsCount": 1,
+    "department": "Information Technology",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-030",
+    "description": "Normal: SGPA 5.50, CGPA 6.20 with 1 backlog",
+    "currentSgpa": 5.5,
+    "currentCgpa": 6.2,
+    "activeBacklogsCount": 1,
+    "department": "Computer Science & Engineering",
+    "semester": 7,
+    "academicYear": "LY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-031",
+    "description": "High Performer: Perfect 10.00 SGPA and CGPA",
+    "currentSgpa": 10,
+    "currentCgpa": 10,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-032",
+    "description": "High Performer: SGPA 9.80, CGPA 9.65",
+    "currentSgpa": 9.8,
+    "currentCgpa": 9.65,
+    "activeBacklogsCount": 0,
+    "department": "Information Technology",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-033",
+    "description": "High Performer: SGPA 9.20, CGPA 9.10",
+    "currentSgpa": 9.2,
+    "currentCgpa": 9.1,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-034",
+    "description": "High Performer: SGPA 8.80, CGPA 8.75",
+    "currentSgpa": 8.8,
+    "currentCgpa": 8.75,
+    "activeBacklogsCount": 0,
+    "department": "Information Technology",
+    "semester": 7,
+    "academicYear": "LY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-035",
+    "description": "High Performer: SGPA 8.50, CGPA 8.40",
+    "currentSgpa": 8.5,
+    "currentCgpa": 8.4,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-036",
+    "description": "Good Standing: SGPA 8.00, CGPA 8.00",
+    "currentSgpa": 8,
+    "currentCgpa": 8,
+    "activeBacklogsCount": 0,
+    "department": "Information Technology",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-037",
+    "description": "Good Standing: SGPA 7.50, CGPA 7.80",
+    "currentSgpa": 7.5,
+    "currentCgpa": 7.8,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-038",
+    "description": "Good Standing: SGPA 7.20, CGPA 7.10",
+    "currentSgpa": 7.2,
+    "currentCgpa": 7.1,
+    "activeBacklogsCount": 0,
+    "department": "Information Technology",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-039",
+    "description": "Good Standing: SGPA 6.80, CGPA 6.90",
+    "currentSgpa": 6.8,
+    "currentCgpa": 6.9,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-040",
+    "description": "Good Standing: SGPA 6.20, CGPA 6.40",
+    "currentSgpa": 6.2,
+    "currentCgpa": 6.4,
+    "activeBacklogsCount": 0,
+    "department": "Information Technology",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-041",
+    "description": "Independent Evaluation: Rule A triggers with null SGPA (backlogs=2, CGPA=7.0)",
+    "currentSgpa": null,
+    "currentCgpa": 7,
+    "activeBacklogsCount": 2,
+    "department": "Computer Science & Engineering",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN"
+    ],
+    "expectedMissingIndicators": [
+      "currentSgpa"
+    ],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-042",
+    "description": "Independent Evaluation: Rule C triggers with null SGPA (CGPA=5.20, backlogs=1)",
+    "currentSgpa": null,
+    "currentCgpa": 5.2,
+    "activeBacklogsCount": 1,
+    "department": "Information Technology",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_C_BORDERLINE_CGPA_WITH_BACKLOG"
+    ],
+    "expectedMissingIndicators": [
+      "currentSgpa"
+    ],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-043",
+    "description": "Incomplete Evidence: null SGPA, CGPA=7.00, 0 backlogs -> ASSESSMENT_PENDING",
+    "currentSgpa": null,
+    "currentCgpa": 7,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "ASSESSMENT_PENDING",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [
+      "currentSgpa"
+    ],
+    "expectedIsAtRisk": null,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-044",
+    "description": "Independent Evaluation: Rule B triggers with null CGPA (SGPA=4.50, backlogs=0)",
+    "currentSgpa": 4.5,
+    "currentCgpa": null,
+    "activeBacklogsCount": 0,
+    "department": "Information Technology",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_B_SUB_PASSING_SGPA"
+    ],
+    "expectedMissingIndicators": [
+      "currentCgpa"
+    ],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-045",
+    "description": "Incomplete Evidence: SGPA=6.50, null CGPA, 1 backlog -> ASSESSMENT_PENDING",
+    "currentSgpa": 6.5,
+    "currentCgpa": null,
+    "activeBacklogsCount": 1,
+    "department": "Computer Science & Engineering",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "ASSESSMENT_PENDING",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [
+      "currentCgpa"
+    ],
+    "expectedIsAtRisk": null,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-046",
+    "description": "Incomplete Evidence: SGPA=6.00, null CGPA, 0 backlogs -> ASSESSMENT_PENDING",
+    "currentSgpa": 6,
+    "currentCgpa": null,
+    "activeBacklogsCount": 0,
+    "department": "Information Technology",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "ASSESSMENT_PENDING",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [
+      "currentCgpa"
+    ],
+    "expectedIsAtRisk": null,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-047",
+    "description": "Section A Example 4: SGPA=null, CGPA=null, backlogs=0 -> ASSESSMENT_PENDING",
+    "currentSgpa": null,
+    "currentCgpa": null,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "ASSESSMENT_PENDING",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [
+      "currentSgpa",
+      "currentCgpa"
+    ],
+    "expectedIsAtRisk": null,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-048",
+    "description": "Section A Example 1: SGPA=null, CGPA=null, backlogs=2 -> AT_RISK (Rule A)",
+    "currentSgpa": null,
+    "currentCgpa": null,
+    "activeBacklogsCount": 2,
+    "department": "Information Technology",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN"
+    ],
+    "expectedMissingIndicators": [
+      "currentSgpa",
+      "currentCgpa"
+    ],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-049",
+    "description": "Section A Example 2: SGPA=4.5, CGPA=null, backlogs=null -> AT_RISK (Rule B)",
+    "currentSgpa": 4.5,
+    "currentCgpa": null,
+    "activeBacklogsCount": null,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_B_SUB_PASSING_SGPA"
+    ],
+    "expectedMissingIndicators": [
+      "activeBacklogsCount",
+      "currentCgpa"
+    ],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-050",
+    "description": "Section A Example 6: SGPA=4.5, CGPA=null, backlogs=2 -> AT_RISK (Rules A and B)",
+    "currentSgpa": 4.5,
+    "currentCgpa": null,
+    "activeBacklogsCount": 2,
+    "department": "Information Technology",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN",
+      "RULE_B_SUB_PASSING_SGPA"
+    ],
+    "expectedMissingIndicators": [
+      "currentCgpa"
+    ],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-051",
+    "description": "Section A Example 3: SGPA=null, CGPA=5.2, backlogs=1 -> AT_RISK (Rule C)",
+    "currentSgpa": null,
+    "currentCgpa": 5.2,
+    "activeBacklogsCount": 1,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_C_BORDERLINE_CGPA_WITH_BACKLOG"
+    ],
+    "expectedMissingIndicators": [
+      "currentSgpa"
+    ],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-052",
+    "description": "Section A Example 5: SGPA=7.5, CGPA=7.2, backlogs=0 -> NORMAL (All valid)",
+    "currentSgpa": 7.5,
+    "currentCgpa": 7.2,
+    "activeBacklogsCount": 0,
+    "department": "Information Technology",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-053",
+    "description": "Section D Case: Null backlogs with independently valid low SGPA 4.2 -> AT_RISK",
+    "currentSgpa": 4.2,
+    "currentCgpa": 7,
+    "activeBacklogsCount": null,
+    "department": "Computer Science & Engineering",
+    "semester": 7,
+    "academicYear": "LY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_B_SUB_PASSING_SGPA"
+    ],
+    "expectedMissingIndicators": [
+      "activeBacklogsCount"
+    ],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-054",
+    "description": "Section D Case: Null backlogs with normal SGPA/CGPA -> ASSESSMENT_PENDING",
+    "currentSgpa": 7,
+    "currentCgpa": 7,
+    "activeBacklogsCount": null,
+    "department": "Information Technology",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "ASSESSMENT_PENDING",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [
+      "activeBacklogsCount"
+    ],
+    "expectedIsAtRisk": null,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-055",
+    "description": "Section D Case: Negative backlog count (-1) with low SGPA 4.0 -> AT_RISK (Rule B)",
+    "currentSgpa": 4,
+    "currentCgpa": null,
+    "activeBacklogsCount": -1,
+    "department": "Computer Science & Engineering",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_B_SUB_PASSING_SGPA"
+    ],
+    "expectedMissingIndicators": [
+      "currentCgpa"
+    ],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": [
+      "activeBacklogsCount"
+    ]
+  },
+  {
+    "studentRef": "SYNTH-STU-056",
+    "description": "Section D Case: Negative backlog count (-1) with normal SGPA/CGPA -> ASSESSMENT_PENDING",
+    "currentSgpa": 7,
+    "currentCgpa": 7.5,
+    "activeBacklogsCount": -1,
+    "department": "Information Technology",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "ASSESSMENT_PENDING",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": null,
+    "expectedInvalidIndicators": [
+      "activeBacklogsCount"
+    ]
+  },
+  {
+    "studentRef": "SYNTH-STU-057",
+    "description": "Section D Case: Non-integer backlog count (2.5) with normal SGPA/CGPA -> ASSESSMENT_PENDING",
+    "currentSgpa": 7,
+    "currentCgpa": 7.5,
+    "activeBacklogsCount": 2.5,
+    "department": "Computer Science & Engineering",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "ASSESSMENT_PENDING",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": null,
+    "expectedInvalidIndicators": [
+      "activeBacklogsCount"
+    ]
+  },
+  {
+    "studentRef": "SYNTH-STU-058",
+    "description": "Section D Case: Non-integer backlog count (2.5) with low SGPA 4.2 -> AT_RISK (Rule B)",
+    "currentSgpa": 4.2,
+    "currentCgpa": 6,
+    "activeBacklogsCount": 2.5,
+    "department": "Information Technology",
+    "semester": 7,
+    "academicYear": "LY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_B_SUB_PASSING_SGPA"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": [
+      "activeBacklogsCount"
+    ]
+  },
+  {
+    "studentRef": "SYNTH-STU-059",
+    "description": "Section D Case: Invalid SGPA out of range (12.0) with normal CGPA -> ASSESSMENT_PENDING",
+    "currentSgpa": 12,
+    "currentCgpa": 8,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "ASSESSMENT_PENDING",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": null,
+    "expectedInvalidIndicators": [
+      "currentSgpa"
+    ]
+  },
+  {
+    "studentRef": "SYNTH-STU-060",
+    "description": "Section D Case: Invalid negative CGPA (-0.5) with normal SGPA -> ASSESSMENT_PENDING",
+    "currentSgpa": 7,
+    "currentCgpa": -0.5,
+    "activeBacklogsCount": 0,
+    "department": "Information Technology",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "ASSESSMENT_PENDING",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": null,
+    "expectedInvalidIndicators": [
+      "currentCgpa"
+    ]
+  },
+  {
+    "studentRef": "SYNTH-STU-061",
+    "description": "Invalid SGPA (-1.0) with Rule A valid backlogs=2 -> AT_RISK (Rule A)",
+    "currentSgpa": -1,
+    "currentCgpa": 7,
+    "activeBacklogsCount": 2,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": [
+      "currentSgpa"
+    ]
+  },
+  {
+    "studentRef": "SYNTH-STU-062",
+    "description": "Invalid CGPA (11.5) with Rule A valid backlogs=3 -> AT_RISK (Rule A)",
+    "currentSgpa": 6,
+    "currentCgpa": 11.5,
+    "activeBacklogsCount": 3,
+    "department": "Information Technology",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": [
+      "currentCgpa"
+    ]
+  },
+  {
+    "studentRef": "SYNTH-STU-063",
+    "description": "Valid backlogs=0 explicitly recognized as valid complete -> NORMAL",
+    "currentSgpa": 8,
+    "currentCgpa": 8,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-064",
+    "description": "Dual Infinitesimal Boundary: SGPA 4.999, CGPA 5.499 with 1 backlog -> AT_RISK (Rules B & C)",
+    "currentSgpa": 4.999,
+    "currentCgpa": 5.499,
+    "activeBacklogsCount": 1,
+    "department": "Information Technology",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_B_SUB_PASSING_SGPA",
+      "RULE_C_BORDERLINE_CGPA_WITH_BACKLOG"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-065",
+    "description": "Decoupling: High attendance (95%) CANNOT override Rule B (SGPA 4.80) -> AT_RISK",
+    "currentSgpa": 4.8,
+    "currentCgpa": 6.5,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_B_SUB_PASSING_SGPA"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-066",
+    "description": "Decoupling: Perfect attendance (100%) CANNOT override Rule A (3 backlogs) -> AT_RISK",
+    "currentSgpa": 7,
+    "currentCgpa": 7,
+    "activeBacklogsCount": 3,
+    "department": "Information Technology",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN"
+    ],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-067",
+    "description": "Decoupling: Low attendance (20%) does NOT trigger baseline when academics normal -> NORMAL",
+    "currentSgpa": 7.5,
+    "currentCgpa": 7.5,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 7,
+    "academicYear": "LY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-068",
+    "description": "Decoupling: Zero attendance does NOT trigger baseline when academics normal -> NORMAL",
+    "currentSgpa": 6.5,
+    "currentCgpa": 6.5,
+    "activeBacklogsCount": 1,
+    "department": "Information Technology",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-069",
+    "description": "All 3 fields null/undefined -> ASSESSMENT_PENDING",
+    "currentSgpa": null,
+    "currentCgpa": null,
+    "activeBacklogsCount": null,
+    "department": "Computer Science & Engineering",
+    "semester": 1,
+    "academicYear": "FY",
+    "expectedClassification": "ASSESSMENT_PENDING",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [
+      "activeBacklogsCount",
+      "currentSgpa",
+      "currentCgpa"
+    ],
+    "expectedIsAtRisk": null,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-070",
+    "description": "NaN SGPA with Rule A valid backlogs=4 -> AT_RISK (Rule A)",
+    "currentSgpa": null,
+    "currentCgpa": 7,
+    "activeBacklogsCount": 4,
+    "department": "Information Technology",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN"
+    ],
+    "expectedMissingIndicators": [
+      "currentSgpa"
+    ],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-071",
+    "description": "NaN CGPA with Rule B valid low SGPA=3.5 -> AT_RISK (Rule B)",
+    "currentSgpa": 3.5,
+    "currentCgpa": null,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_B_SUB_PASSING_SGPA"
+    ],
+    "expectedMissingIndicators": [
+      "currentCgpa"
+    ],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-072",
+    "description": "NaN Backlogs with normal SGPA/CGPA -> ASSESSMENT_PENDING",
+    "currentSgpa": 8,
+    "currentCgpa": 8,
+    "activeBacklogsCount": null,
+    "department": "Information Technology",
+    "semester": 7,
+    "academicYear": "LY",
+    "expectedClassification": "ASSESSMENT_PENDING",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [
+      "activeBacklogsCount"
+    ],
+    "expectedIsAtRisk": null,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-073",
+    "description": "Infinity SGPA with normal CGPA & 0 backlogs -> ASSESSMENT_PENDING",
+    "currentSgpa": null,
+    "currentCgpa": 8,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 5,
+    "academicYear": "TY",
+    "expectedClassification": "ASSESSMENT_PENDING",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [
+      "currentSgpa"
+    ],
+    "expectedIsAtRisk": null,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-074",
+    "description": "Tri-Rule Trigger with partial missing indicators: Rule A & Rule C with null SGPA",
+    "currentSgpa": null,
+    "currentCgpa": 4.8,
+    "activeBacklogsCount": 3,
+    "department": "Information Technology",
+    "semester": 3,
+    "academicYear": "SY",
+    "expectedClassification": "AT_RISK",
+    "expectedTriggeredRules": [
+      "RULE_A_BACKLOG_BURDEN",
+      "RULE_C_BORDERLINE_CGPA_WITH_BACKLOG"
+    ],
+    "expectedMissingIndicators": [
+      "currentSgpa"
+    ],
+    "expectedIsAtRisk": true,
+    "expectedInvalidIndicators": []
+  },
+  {
+    "studentRef": "SYNTH-STU-075",
+    "description": "Clean Upper Boundary: SGPA=10.0, CGPA=10.0, backlogs=0 -> NORMAL",
+    "currentSgpa": 10,
+    "currentCgpa": 10,
+    "activeBacklogsCount": 0,
+    "department": "Computer Science & Engineering",
+    "semester": 7,
+    "academicYear": "LY",
+    "expectedClassification": "NORMAL",
+    "expectedTriggeredRules": [],
+    "expectedMissingIndicators": [],
+    "expectedIsAtRisk": false,
+    "expectedInvalidIndicators": []
+  }
+]

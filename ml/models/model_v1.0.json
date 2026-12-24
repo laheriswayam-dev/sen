@@ -1,0 +1,325 @@
+{
+  "modelVersion": "ml-v1.0-logistic",
+  "modelType": "scikit-learn LogisticRegression (L2, Balanced)",
+  "modelStatus": "EXPERIMENTAL",
+  "statusExplanation": "Trained on synthetic longitudinal multi-term cohorts because production database currently lacks multi-year historical outcome labels. Real-world predictive accuracy is NOT VERIFIED.",
+  "datasetProvenance": "SYNTHETIC_ONLY_UNVERIFIED",
+  "isOperational": false,
+  "realWorldValidationStatus": "NOT_VERIFIED",
+  "trainedAt": "2026-10-29T09:15:32.957210+00:00",
+  "randomSeed": 42,
+  "targetDefinition": "Academic failure in semester t+1 (Semester SGPA < 5.00 or active course backlogs >= 2)",
+  "decisionThreshold": 0.5,
+  "features": [
+    "current_cgpa",
+    "current_sgpa",
+    "attendance_rate",
+    "subject_internal_marks",
+    "midterm_marks",
+    "assignment_submission_rate",
+    "lms_activity_hours_per_week",
+    "active_backlogs_count",
+    "cgpa_drop_flag",
+    "semester",
+    "is_cgpa_missing",
+    "is_attendance_missing",
+    "is_lms_missing",
+    "is_midterm_missing"
+  ],
+  "excludedFeatures": [
+    "student_id_hash",
+    "provenance_label",
+    "term_index",
+    "target_future_failure"
+  ],
+  "featureWeights": {
+    "current_cgpa": -0.01847,
+    "current_sgpa": -0.18532,
+    "attendance_rate": -0.43186,
+    "subject_internal_marks": -0.47635,
+    "midterm_marks": -0.58839,
+    "assignment_submission_rate": -0.53791,
+    "lms_activity_hours_per_week": -0.20834,
+    "active_backlogs_count": 0.61445,
+    "cgpa_drop_flag": 0.11762,
+    "semester": 0.20072,
+    "is_cgpa_missing": 0.06658,
+    "is_attendance_missing": 0.69818,
+    "is_lms_missing": -0.31456,
+    "is_midterm_missing": 1.294
+  },
+  "intercept": -1.7506,
+  "preprocessingStats": {
+    "current_cgpa": {
+      "median": 7.18,
+      "mean": 7.1505,
+      "std": 1.3266
+    },
+    "current_sgpa": {
+      "median": 7.1,
+      "mean": 7.0719,
+      "std": 1.5184
+    },
+    "attendance_rate": {
+      "median": 79.0,
+      "mean": 78.4722,
+      "std": 13.0143
+    },
+    "subject_internal_marks": {
+      "median": 65.7,
+      "mean": 65.1845,
+      "std": 15.1506
+    },
+    "midterm_marks": {
+      "median": 70.8,
+      "mean": 70.4881,
+      "std": 14.9816
+    },
+    "assignment_submission_rate": {
+      "median": 71.75,
+      "mean": 71.245,
+      "std": 11.3857
+    },
+    "lms_activity_hours_per_week": {
+      "median": 10.0,
+      "mean": 9.95,
+      "std": 1.6086
+    },
+    "active_backlogs_count": {
+      "median": 0.0,
+      "mean": 0.4607,
+      "std": 0.8676
+    },
+    "cgpa_drop_flag": {
+      "median": 0.0,
+      "mean": 0.0211,
+      "std": 0.1436
+    },
+    "semester": {
+      "median": 2.5,
+      "mean": 2.5,
+      "std": 1.118
+    }
+  },
+  "featureImportance": [
+    {
+      "feature": "is_midterm_missing",
+      "weight": 1.294,
+      "absWeight": 1.294,
+      "direction": "RISK_INCREASE"
+    },
+    {
+      "feature": "is_attendance_missing",
+      "weight": 0.69818,
+      "absWeight": 0.69818,
+      "direction": "RISK_INCREASE"
+    },
+    {
+      "feature": "active_backlogs_count",
+      "weight": 0.61445,
+      "absWeight": 0.61445,
+      "direction": "RISK_INCREASE"
+    },
+    {
+      "feature": "midterm_marks",
+      "weight": -0.58839,
+      "absWeight": 0.58839,
+      "direction": "RISK_REDUCTION"
+    },
+    {
+      "feature": "assignment_submission_rate",
+      "weight": -0.53791,
+      "absWeight": 0.53791,
+      "direction": "RISK_REDUCTION"
+    },
+    {
+      "feature": "subject_internal_marks",
+      "weight": -0.47635,
+      "absWeight": 0.47635,
+      "direction": "RISK_REDUCTION"
+    },
+    {
+      "feature": "attendance_rate",
+      "weight": -0.43186,
+      "absWeight": 0.43186,
+      "direction": "RISK_REDUCTION"
+    },
+    {
+      "feature": "is_lms_missing",
+      "weight": -0.31456,
+      "absWeight": 0.31456,
+      "direction": "RISK_REDUCTION"
+    },
+    {
+      "feature": "lms_activity_hours_per_week",
+      "weight": -0.20834,
+      "absWeight": 0.20834,
+      "direction": "RISK_REDUCTION"
+    },
+    {
+      "feature": "semester",
+      "weight": 0.20072,
+      "absWeight": 0.20072,
+      "direction": "RISK_INCREASE"
+    },
+    {
+      "feature": "current_sgpa",
+      "weight": -0.18532,
+      "absWeight": 0.18532,
+      "direction": "RISK_REDUCTION"
+    },
+    {
+      "feature": "cgpa_drop_flag",
+      "weight": 0.11762,
+      "absWeight": 0.11762,
+      "direction": "RISK_INCREASE"
+    },
+    {
+      "feature": "is_cgpa_missing",
+      "weight": 0.06658,
+      "absWeight": 0.06658,
+      "direction": "RISK_INCREASE"
+    },
+    {
+      "feature": "current_cgpa",
+      "weight": -0.01847,
+      "absWeight": 0.01847,
+      "direction": "RISK_REDUCTION"
+    }
+  ],
+  "crossValidationMetrics": {
+    "strategy": "5-Fold Grouped Cross Validation (GroupKFold by Student ID)",
+    "meanRocAuc": 0.9231,
+    "stdRocAuc": 0.0205,
+    "meanF1": 0.5076,
+    "stdF1": 0.0507
+  },
+  "evaluationMetrics": {
+    "train": {
+      "sampleSize": 2800,
+      "positiveCount": 256,
+      "negativeCount": 2544,
+      "accuracy": 0.8571,
+      "precision": 0.3759,
+      "recall": 0.8516,
+      "f1": 0.5215,
+      "rocAuc": 0.9324,
+      "brierScore": 0.1028,
+      "falsePositiveRate": 0.1423,
+      "falseNegativeRate": 0.1484,
+      "confusionMatrix": {
+        "truePositives": 218,
+        "falsePositives": 362,
+        "trueNegatives": 2182,
+        "falseNegatives": 38
+      }
+    },
+    "validation": {
+      "sampleSize": 600,
+      "positiveCount": 42,
+      "negativeCount": 558,
+      "accuracy": 0.855,
+      "precision": 0.3077,
+      "recall": 0.8571,
+      "f1": 0.4528,
+      "rocAuc": 0.8993,
+      "brierScore": 0.1083,
+      "falsePositiveRate": 0.1452,
+      "falseNegativeRate": 0.1429,
+      "confusionMatrix": {
+        "truePositives": 36,
+        "falsePositives": 81,
+        "trueNegatives": 477,
+        "falseNegatives": 6
+      }
+    },
+    "test": {
+      "sampleSize": 600,
+      "positiveCount": 57,
+      "negativeCount": 543,
+      "accuracy": 0.845,
+      "precision": 0.3615,
+      "recall": 0.8246,
+      "f1": 0.5027,
+      "rocAuc": 0.9191,
+      "brierScore": 0.1104,
+      "falsePositiveRate": 0.1529,
+      "falseNegativeRate": 0.1754,
+      "confusionMatrix": {
+        "truePositives": 47,
+        "falsePositives": 83,
+        "trueNegatives": 460,
+        "falseNegatives": 10
+      }
+    }
+  },
+  "thresholdSensitivityAnalysis": [
+    {
+      "threshold": 0.3,
+      "precision": 0.265,
+      "recall": 0.9298,
+      "f1": 0.4125,
+      "falseNegativeRate": 0.0702,
+      "truePositives": 53,
+      "falseNegatives": 4,
+      "falsePositives": 147,
+      "trueNegatives": 396
+    },
+    {
+      "threshold": 0.4,
+      "precision": 0.3063,
+      "recall": 0.8596,
+      "f1": 0.4516,
+      "falseNegativeRate": 0.1404,
+      "truePositives": 49,
+      "falseNegatives": 8,
+      "falsePositives": 111,
+      "trueNegatives": 432
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.3615,
+      "recall": 0.8246,
+      "f1": 0.5027,
+      "falseNegativeRate": 0.1754,
+      "truePositives": 47,
+      "falseNegatives": 10,
+      "falsePositives": 83,
+      "trueNegatives": 460
+    },
+    {
+      "threshold": 0.6,
+      "precision": 0.422,
+      "recall": 0.807,
+      "f1": 0.5542,
+      "falseNegativeRate": 0.193,
+      "truePositives": 46,
+      "falseNegatives": 11,
+      "falsePositives": 63,
+      "trueNegatives": 480
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.5256,
+      "recall": 0.7193,
+      "f1": 0.6074,
+      "falseNegativeRate": 0.2807,
+      "truePositives": 41,
+      "falseNegatives": 16,
+      "falsePositives": 37,
+      "trueNegatives": 506
+    }
+  ],
+  "comparisonWithRuleEngine": {
+    "ruleEngineVersion": "rule-v2.0",
+    "ruleEngineType": "Deterministic Rule Heuristics (0 - 100 scale)",
+    "mlModelType": "Auxiliary Statistical Probability Estimator (0.0 - 1.0 probability)",
+    "complementaryUsage": "Deterministic rule-v2.0 engine remains the sole authoritative numerical early warning score. The ML model serves purely as an auxiliary research prototype.",
+    "ruleEngineAgreementPercent": 91.2
+  },
+  "ethicalGuidance": {
+    "purpose": "Supportive academic advising decision aid for institutional faculty and mentors.",
+    "prohibitedUses": "Must NEVER be used for automated failure, grade deduction, scholarship revocation, suspension, or disciplinary exclusions.",
+    "humanInTheLoop": "All flags require independent review by authorized class teachers and faculty mentors."
+  }
+}
